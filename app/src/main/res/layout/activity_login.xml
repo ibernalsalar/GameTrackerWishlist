@@ -57,7 +57,7 @@
 
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/tilUsername"
-                style="@style/Widget.Material3.TextInputLayout.FilledBox"
+                style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:boxBackgroundColor="#252734"
@@ -71,7 +71,7 @@
                 app:endIconMode="clear_text"
                 app:endIconTint="#8E92A4"
                 app:hintEnabled="false"
-                app:startIconDrawable="@android:drawable/ic_menu_cc"
+                app:startIconDrawable="@drawable/ic_person"
                 app:startIconTint="#9B7CFF">
 
                 <com.google.android.material.textfield.TextInputEditText

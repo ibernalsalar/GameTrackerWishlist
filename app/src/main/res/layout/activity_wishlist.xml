@@ -12,7 +12,7 @@
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/tilSearchWishlist"
-        style="@style/Widget.Material3.TextInputLayout.FilledBox"
+        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         app:boxBackgroundColor="#1B1C26"
@@ -37,7 +37,7 @@
             android:hint="Filtrar en tu wishlist..."
             android:inputType="text"
             android:maxLines="1"
-            android:paddingVertical="12dp"
+            android:paddingVertical="16dp"
             android:textColor="#FFFFFF"
             android:textColorHint="#7B8098"
             android:textSize="15sp" />
@@ -54,12 +54,12 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tilSearchWishlist"
-        tools:listitem="@layout/item_wishlist" />
+        tools:listitem="@layout/activity_item_wihslist" />
 
     <TextView
         android:id="@+id/tvEmptyWishlist"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
+        android:layout_width="195dp"
+        android:layout_height="32dp"
         android:gravity="center"
         android:text="La lista de deseos está vacía"
         android:textColor="#8E92A4"
