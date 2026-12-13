@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Game Tracker &amp; Wishlist</string>
+    <string name="login_salir">Salir</string>
+    <string name="login_subtitulo">Sincroniza tus alertas de ofertas y biblioteca.</string>
+    <string name="login_nombre_usuario">Nombre de usuario</string>
+    <string name="login_hint_usuario">Escribe tu usuario</string>
+    <string name="login_usuario_ejemplo">Pepe</string>
+    <string name="login_iniciar_sesion">Iniciar Sesión</string>
+    <string name="login_usuario_no_encontrado">❌ Usuario no encontrado</string>
+    <string name="login_mensaje_usuario_no_encontrado">El perfil \"Pepe\" no existe ¿Deseas crear un nuevo perfil y acceder?</string>
+    <string name="login_cancelar">Cancelar</string>
+    <string name="login_crear_perfil">Crear Perfil</string>
+</resources>

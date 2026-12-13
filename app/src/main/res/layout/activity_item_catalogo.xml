@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="#1B1C26"
+    app:cardCornerRadius="14dp"
+    app:strokeColor="#2A2C3A"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivCoverCatalogo"
+            android:layout_width="76dp"
+            android:layout_height="96dp"
+            android:background="#252734"
+            android:contentDescription="Portada del juego"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTituloCatalogo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="Título del juego"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivCoverCatalogo"
+            app:layout_constraintTop_toTopOf="@id/ivCoverCatalogo" />
+
+        <TextView
+            android:id="@+id/tvPrecioOriginal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="10dp"
+            android:text="$59.99"
+            android:textColor="#8E92A4"
+            android:textSize="13sp"
+            app:layout_constraintStart_toEndOf="@id/ivCoverCatalogo"
+            app:layout_constraintTop_toBottomOf="@id/tvTituloCatalogo" />
+
+        <TextView
+            android:id="@+id/tvPrecioRebajado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="2dp"
+            android:text="$19.99"
+            android:textColor="#9B7CFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/ivCoverCatalogo"
+            app:layout_constraintStart_toEndOf="@id/ivCoverCatalogo"
+            app:layout_constraintTop_toBottomOf="@id/tvPrecioOriginal" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
