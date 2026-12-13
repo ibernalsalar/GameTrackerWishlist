@@ -5,15 +5,9 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.launch
-import retrofit2.Retrofit
-import retrofit2.converter.gson.GsonConverterFactory
 
 class CatalogoViewModel : ViewModel() {
-    private val api: ApiJuegos = Retrofit.Builder()
-        .baseUrl("https://www.cheapshark.com/api/1.0/")
-        .addConverterFactory(GsonConverterFactory.create())
-        .build()
-        .create(ApiJuegos::class.java)
+    private val api: ApiJuegos = RetrofitClient.api
 
     private val _ofertas = MutableLiveData<List<JuegoOferta>>(emptyList())
     val ofertas: LiveData<List<JuegoOferta>> get() = _ofertas

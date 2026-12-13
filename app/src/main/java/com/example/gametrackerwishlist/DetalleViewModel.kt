@@ -6,16 +6,10 @@ import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.launch
-import retrofit2.Retrofit
-import retrofit2.converter.gson.GsonConverterFactory
 
 class DetalleViewModel(application: Application) : AndroidViewModel(application) {
     private val wishlistDao = AppDatabase.obtenerBaseDatos(application).wishlistDao()
-    private val api: ApiJuegos = Retrofit.Builder()
-        .baseUrl("https://www.cheapshark.com/api/1.0/")
-        .addConverterFactory(GsonConverterFactory.create())
-        .build()
-        .create(ApiJuegos::class.java)
+    private val api: ApiJuegos = RetrofitClient.api
 
     private val _detalle = MutableLiveData<JuegoDetalle?>()
     val detalle: LiveData<JuegoDetalle?> get() = _detalle

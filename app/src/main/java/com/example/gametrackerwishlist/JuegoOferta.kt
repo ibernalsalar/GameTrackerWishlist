@@ -1,5 +1,6 @@
 package com.example.gametrackerwishlist
 
+//Para que no me de error los nombres de los valores
 import com.google.gson.annotations.SerializedName
 
 data class JuegoOferta(
